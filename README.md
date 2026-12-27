@@ -144,9 +144,7 @@ I work with data to identify patterns, evaluate performance, and transform compl
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/yeswanth-doppalapudi-9a5700246/](https://www.linkedin.com/in/yeswanth-doppalapudi-9a5700246/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Yeswanth%20Doppalapudi-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Yeswanth%20Doppalapudi-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
+\<a href="[https://www.linkedin.com/in/yeswanth-doppalapudi-9a5700246/](https://www.linkedin.com/in/yeswanth-doppalapudi-9a5700246/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Yeswanth%20Doppalapudi-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Yeswanth%20Doppalapudi-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
 
 \<a href="mailto\:yeswanth.ai369\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-yeswanth.ai369%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-yeswanth.ai369%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
